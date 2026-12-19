@@ -17,7 +17,7 @@ int main() {
         if (p.name.empty()) p.name = "Гость";
     }
     while (true) {
-        std::cout << "\nСтартовый проект\n" << p.name << " | " << p.balance
+        std::cout << "\n======= CASINO ROYALE =======\n" << p.name << " | " << p.balance
                   << " фишек\n1. Рулетка\n2. Блэкджек\n3. Автомат\n4. Статистика\n5. Правила\n0. Сохранить и выйти\n";
         int choice = input("> ", 0, 5);
         if (!choice) { saveGame(p); break; }
